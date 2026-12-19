@@ -1,6 +1,6 @@
 # Image credits
 
-Photos used on this site. All are real photographs from [Pexels](https://www.pexels.com), used under the [Pexels License](https://www.pexels.com/license/) (free to use, attribution not required but given here). Each file was cropped, resized and converted to WebP.
+Photos used on this site. All are real photographs from [Pexels](https://www.pexels.com) (under the [Pexels License](https://www.pexels.com/license/)) or [Unsplash](https://unsplash.com) (under the [Unsplash License](https://unsplash.com/license)). Both are free to use; attribution is not required but is given here. Each file was cropped, resized and converted to WebP.
 
 | File | Shows | Photographer | Source | License |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Photos used on this site. All are real photographs from [Pexels](https://www.pex
 | `assets/img/tours/malaysia-singapore.webp` | Supertree Grove at Gardens by the Bay, Singapore | Nextvoyage | https://www.pexels.com/photo/gardens-by-the-bay-under-the-blue-sky-3881761/ | Pexels License |
 | `assets/img/tours/best-of-dubai.webp` | Downtown Dubai skyline with the Burj Khalifa at dusk | Yassen Kounchev | https://www.pexels.com/photo/illuminated-downtown-of-dubai-with-burj-khalifa-19756845/ | Pexels License |
 | `assets/img/tours/azerbaijan.webp` | Flame Towers above central Baku, Azerbaijan | Ismail O. Ukav | https://www.pexels.com/photo/drone-photography-of-baku-azerbaijan-7805616/ | Pexels License |
+| `assets/img/tours/azerbaijan-winter.webp` | Chairlift on the snowy slopes of Shahdag Mountain Resort, Azerbaijan | Shabnam Bakhshaliyeva | https://unsplash.com/photos/snow-covered-mountain-during-daytime-sxWH5znAUFY | Unsplash License |
 | `assets/img/tours/china-experience.webp` | Great Wall of China winding over mountains | River He | https://www.pexels.com/photo/great-wall-of-china-against-mountainous-landscape-28910661/ | Pexels License |
 | `assets/img/tours/canada-usa.webp` | Horseshoe Falls at Niagara Falls at sunset | Sergey Pesterev | https://www.pexels.com/photo/niagara-falls-toronto-canada-14578422/ | Pexels License |
 | `assets/img/tours/ceylon-chronicles.webp` | Sigiriya Rock Fortress rising above the forest, Sri Lanka | Harsha Samaranayake | https://www.pexels.com/photo/sigiriya-sri-lanka-13391116/ | Pexels License |
@@ -30,5 +31,3 @@ Photos used on this site. All are real photographs from [Pexels](https://www.pex
 | `assets/img/visa/malaysia.webp` | Kuala Lumpur skyline with the Petronas Twin Towers | Yulia | https://www.pexels.com/photo/high-rise-buildings-of-kuala-lumpur-3815533/ | Pexels License |
 | `assets/img/visa/dubai.webp` | Burj Al Arab on the Dubai coast | Aleksandar Pasaric | https://www.pexels.com/photo/burj-al-arab-dubai-2044434/ | Pexels License |
 | `assets/img/visa/china.webp` | Shanghai Tower and Lujiazui skyline, Shanghai | Neil Ni | https://www.pexels.com/photo/skyscrapers-in-shanghai-s-financial-district-31772144/ | Pexels License |
-
-Not replaced yet: `images/tours/azerbaijan-winter.jpg` (Winter Highlights of Azerbaijan card) still uses the original image.
